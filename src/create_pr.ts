@@ -135,10 +135,7 @@ export async function createPR(fixResults:any, options:any, flawArray:any){
                 repo: repoName,
                 path: keys[i],
                 message: `Veracode-Fix-Bot - update ${keys[i]} with patch`,
-                committer: {
-                  name: 'Veracode Fix Bot',
-                  email: options.emailForCommits
-                },
+               
                 content: Buffer.from(updatedContent).toString('base64'),
                 sha: fileSha,
                 branch: branchName,
